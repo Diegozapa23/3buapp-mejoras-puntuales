@@ -110,3 +110,7 @@ Regla para ambos: las láminas tienen poco texto a propósito. Primero la idea e
 **¿La web y la app de escritorio comparten las mismas reglas?** Sí. Las reglas de negocio viven en la base (funciones SQL y RLS) y el TypeScript compartido se copia del repo web y se verifica con `verificar:compartido`.
 
 **¿Cómo sabremos que una mejora quedó bien?** Cada lámina tiene un criterio de aceptación verificable: que lo que se ve en pantalla coincida con lo que sale en el CSV, que un rechazo se vea en el Panel, que eliminar y restaurar devuelva la calificación idéntica.
+
+**¿Por qué se mantiene el segundo factor si ya hay recuperación por correo?** Porque la recuperación solo permite definir una contraseña nueva: sin el segundo factor, quien acceda al correo podría entrar con esa clave. El enlace es de un solo uso, vence, y después de usarlo el TOTP sigue siendo obligatorio.
+
+**¿Qué queda pendiente fuera de estas siete mejoras?** Acordar con nuam la regla de cálculo de los factores y la definición de los indicadores de Reportes. Las siete mejoras no cambian esas reglas: mejoran cómo se ven los datos, cómo se opera y cómo se respalda cada cambio.
