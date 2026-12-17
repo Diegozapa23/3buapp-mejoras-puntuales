@@ -95,13 +95,13 @@ Regla para ambos: las láminas tienen poco texto a propósito. Primero la idea e
 
 ## Preguntas probables
 
-**¿Por qué empezar por 02 y 03?** Porque combinan esfuerzo bajo con efecto inmediato: los filtros completan lo que Reportes ya hace y el panel muestra qué hacer sin buscar. La recuperación de acceso (07) es acotada, de esfuerzo bajo-medio, y queda en la etapa siguiente junto con la auditoría (06).
+**¿Por qué empezar por 02 y 03?** Porque combinan esfuerzo bajo con efecto inmediato: los filtros completan lo que Reportes ya hace y el panel muestra qué hacer sin buscar.
 
 **¿Por qué la recuperación de acceso (07) queda para después?** Porque el cierre prioriza primero las dos mejoras de esfuerzo bajo y efecto inmediato en la operación diaria: filtros (02) y panel (03). La recuperación de acceso es acotada y de esfuerzo bajo-medio, y se aborda en la etapa siguiente junto con la auditoría legible (06).
 
 **¿Por qué la auditoría de una aprobación ocupa tantas páginas?** Porque se registra un evento por cada fila y cada campo que cambia. Agrupar por carga y mostrar el nombre del actor reduce la revisión a una sola pantalla.
 
-**¿La web ya no obliga a cambiar la clave inicial?** Sí: la obliga a cambiar en el primer ingreso, después del segundo paso. El problema es la ventana previa: hasta ese momento la clave es el dominio del correo y quien conozca el correo puede entrar y enrolar su autenticador. Por eso proponemos una clave inicial aleatoria.
+**¿La web ya obliga a cambiar la clave inicial?** Sí: la obliga a cambiar en el primer ingreso, después del segundo paso. El problema es la ventana previa: hasta ese momento la clave es el dominio del correo y quien conozca el correo puede entrar y enrolar su autenticador. Por eso proponemos una clave inicial aleatoria.
 
 **¿Qué pasa si alguien pierde el acceso?** Con «Olvidé mi contraseña», la misma persona recibe un enlace de un solo uso y define una contraseña nueva; el segundo factor sigue siendo obligatorio.
 
