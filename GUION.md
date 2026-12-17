@@ -95,7 +95,9 @@ Regla para ambos: las láminas tienen poco texto a propósito. Primero la idea e
 
 ## Preguntas probables
 
-**¿Por qué empezar por 02, 03 y 07?** Porque combinan esfuerzo bajo con efecto inmediato: los filtros completan lo que Reportes ya hace, el panel muestra qué hacer sin buscar, y la clave inicial aleatoria más el correo de recuperación cierran el hueco más sensible sin tocar el circuito de cargas.
+**¿Por qué empezar por 02 y 03?** Porque combinan esfuerzo bajo con efecto inmediato: los filtros completan lo que Reportes ya hace y el panel muestra qué hacer sin buscar. La recuperación de acceso (07) es acotada, de esfuerzo bajo-medio, y queda en la etapa siguiente junto con la auditoría (06).
+
+**¿Por qué la recuperación de acceso (07) queda para después?** Porque el cierre prioriza primero las dos mejoras de esfuerzo bajo y efecto inmediato en la operación diaria: filtros (02) y panel (03). La recuperación de acceso es acotada y de esfuerzo bajo-medio, y se aborda en la etapa siguiente junto con la auditoría legible (06).
 
 **¿Por qué la auditoría de una aprobación ocupa tantas páginas?** Porque se registra un evento por cada fila y cada campo que cambia. Agrupar por carga y mostrar el nombre del actor reduce la revisión a una sola pantalla.
 
